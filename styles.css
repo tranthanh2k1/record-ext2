@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    width: 300px;
+    padding: 10px;
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+#recordingsList {
+    margin-top: 10px;
+}
+
+#recordingsList a {
+    display: block;
+    margin: 5px 0;
+    color: #0066cc;
+    text-decoration: none;
+}
